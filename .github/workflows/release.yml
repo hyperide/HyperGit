@@ -28,10 +28,12 @@ on:
         required: true
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   app:
+    permissions:
+      contents: write
     name: Build iOS Simulator .app + attach to release
     runs-on: macos-latest
     env:
