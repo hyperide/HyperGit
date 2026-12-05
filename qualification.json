@@ -1,0 +1,164 @@
+{
+  "at": "2026-12-05T07:22:30.816527+00:00",
+  "project": "hypergit",
+  "repository": "alex-mextner/archive-hypergit-worktrees",
+  "scope": "Supplement to the prior immutable original-container archive: every logical regular member has explicit text scan, exact structural classification, or independently prior-private blob coverage. No original-file deletion occurs here.",
+  "prior_publication_receipt": "/home/ultra/.local/state/conloca-worktree-cleanup-20261204/odroid/named-container-publications/hypergit.json",
+  "prior_publication_receipt_sha256": "10770469e5182e9e764ea8ffd23347b6ef15854e05910d5acfdde83ec23b9d23",
+  "binary_inventory_receipt_sha256": "4aaf4750bf7b5bb4c1f57d8172d068f344a6246b890ee270aef4a44ea40e0331",
+  "structure_receipt_sha256": "d90ed9645c9915b74567e19bd93a8cb56f5a6378c7ee9a2e63340d0ee2d3979b",
+  "required_prior_refs": {
+    "refs/heads/archive/named-backup-containers-20261205": "6764531d710467aa025ea58060ea751a9c8a443f"
+  },
+  "containers": [
+    {
+      "id": "2049-16307452",
+      "original_path": "/run/media/ultra/backups/backups/odroid-wd500-20261114/data/mac-backups/root/archive/xp/gitapp__wt__agent-abc72fb0e1c7fdeb7.tar.zst",
+      "original_signature": {
+        "device": 2049,
+        "inode": 16307452,
+        "mode": 420,
+        "bytes": 6533,
+        "mtime_ns": 1790445242897239425,
+        "ctime_ns": 1794679081156856871,
+        "uid": 1000,
+        "gid": 1000,
+        "nlink": 1
+      },
+      "prior_archive_ref": "refs/heads/archive/named-backup-containers-20261205",
+      "prior_archive_commit": "6764531d710467aa025ea58060ea751a9c8a443f",
+      "prior_archive_blob": "1c01d6c5c50d867f6a6c61a703bfaf5a4be61e10",
+      "archive_sha256": "59172a66b5caa5b70d4037a107cf741ef074009109a66226de5f63bc847bd543",
+      "archive_bytes": 6533,
+      "decoded_tar_sha256": "ced786db600cdc521b88ccfb3cfb507517c602731ad1d8e7c6cfecd8188479b5",
+      "logical_member_count": 11,
+      "text_member_count": 4,
+      "binary_member_count": 7,
+      "preparation_receipt_sha256": "6a8d52e20ddcc16637ddd105e3c241e11d6c6367f23947a3f9b69a3955b33e55",
+      "logical_member_scan_receipt_sha256": "f9de9e880eb37a33040423a98b333593e920bd89cd5eba12cded1373fdd7abe8",
+      "private_reader_receipt_sha256": "10770469e5182e9e764ea8ffd23347b6ef15854e05910d5acfdde83ec23b9d23",
+      "members": [
+        {
+          "member": "._agent-abc72fb0e1c7fdeb7",
+          "ordinal": 1,
+          "bytes": 163,
+          "sha256": "1d0eb3d18bd2ec5a5e72325c0ec7fb26de46887b2e80fd8f243da743a63425a6",
+          "git_blob_oid": "72a8854618c2299ed945ec6aa66da43f09626abb",
+          "native_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "native_policy": "native-default",
+          "qualification": "Exact fully accounted 163-byte AppleDouble layout: empty FinderInfo/resource fork, one 11-byte named provenance attribute; no generic binary-scan clearance claim",
+          "structural_proof_path": "appledouble-structure.json"
+        },
+        {
+          "member": "agent-abc72fb0e1c7fdeb7/._.wtc-meta",
+          "ordinal": 3,
+          "bytes": 163,
+          "sha256": "1d0eb3d18bd2ec5a5e72325c0ec7fb26de46887b2e80fd8f243da743a63425a6",
+          "git_blob_oid": "72a8854618c2299ed945ec6aa66da43f09626abb",
+          "native_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "native_policy": "native-default",
+          "qualification": "Exact fully accounted 163-byte AppleDouble layout: empty FinderInfo/resource fork, one 11-byte named provenance attribute; no generic binary-scan clearance claim",
+          "structural_proof_path": "appledouble-structure.json"
+        },
+        {
+          "member": "agent-abc72fb0e1c7fdeb7/.wtc-meta/._info.txt",
+          "ordinal": 5,
+          "bytes": 163,
+          "sha256": "1d0eb3d18bd2ec5a5e72325c0ec7fb26de46887b2e80fd8f243da743a63425a6",
+          "git_blob_oid": "72a8854618c2299ed945ec6aa66da43f09626abb",
+          "native_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "native_policy": "native-default",
+          "qualification": "Exact fully accounted 163-byte AppleDouble layout: empty FinderInfo/resource fork, one 11-byte named provenance attribute; no generic binary-scan clearance claim",
+          "structural_proof_path": "appledouble-structure.json"
+        },
+        {
+          "member": "agent-abc72fb0e1c7fdeb7/.wtc-meta/info.txt",
+          "ordinal": 6,
+          "bytes": 350,
+          "sha256": "602e59223838137d6629fcb455b10c71f3c7a56ee32561525e7c5b5c0d361a13",
+          "git_blob_oid": "70a56c989157c0c10a1fd8616d3fd5bb01c07791",
+          "native_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "native_policy": "native-default",
+          "qualification": "UTF-8 text without NUL, independently scanned as the exact logical member with unchanged native policy and native exit0"
+        },
+        {
+          "member": "agent-abc72fb0e1c7fdeb7/.wtc-meta/._tracked-changes.patch",
+          "ordinal": 7,
+          "bytes": 163,
+          "sha256": "1d0eb3d18bd2ec5a5e72325c0ec7fb26de46887b2e80fd8f243da743a63425a6",
+          "git_blob_oid": "72a8854618c2299ed945ec6aa66da43f09626abb",
+          "native_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "native_policy": "native-default",
+          "qualification": "Exact fully accounted 163-byte AppleDouble layout: empty FinderInfo/resource fork, one 11-byte named provenance attribute; no generic binary-scan clearance claim",
+          "structural_proof_path": "appledouble-structure.json"
+        },
+        {
+          "member": "agent-abc72fb0e1c7fdeb7/.wtc-meta/tracked-changes.patch",
+          "ordinal": 8,
+          "bytes": 561,
+          "sha256": "d2de695f337a1a3287dd7ceaf59fee1edcd8581fc3a4a8fb741d981779c78c24",
+          "git_blob_oid": "37dfd7a46da0d7c1270db8e5facc9b4b7cb8ea3e",
+          "native_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "native_policy": "native-default",
+          "qualification": "UTF-8 text without NUL, independently scanned as the exact logical member with unchanged native policy and native exit0"
+        },
+        {
+          "member": "agent-abc72fb0e1c7fdeb7/.wtc-meta/._status.txt",
+          "ordinal": 9,
+          "bytes": 163,
+          "sha256": "1d0eb3d18bd2ec5a5e72325c0ec7fb26de46887b2e80fd8f243da743a63425a6",
+          "git_blob_oid": "72a8854618c2299ed945ec6aa66da43f09626abb",
+          "native_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "native_policy": "native-default",
+          "qualification": "Exact fully accounted 163-byte AppleDouble layout: empty FinderInfo/resource fork, one 11-byte named provenance attribute; no generic binary-scan clearance claim",
+          "structural_proof_path": "appledouble-structure.json"
+        },
+        {
+          "member": "agent-abc72fb0e1c7fdeb7/.wtc-meta/status.txt",
+          "ordinal": 10,
+          "bytes": 16,
+          "sha256": "a459844e8a9013f631272c4d21892dc8ac95f65fc5ac738a2fbc7c104c373e79",
+          "git_blob_oid": "e98ea3c0b8fedb8436c04f74c50a6801f09b8dc8",
+          "native_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "native_policy": "native-default",
+          "qualification": "UTF-8 text without NUL, independently scanned as the exact logical member with unchanged native policy and native exit0"
+        },
+        {
+          "member": "agent-abc72fb0e1c7fdeb7/._docs",
+          "ordinal": 11,
+          "bytes": 163,
+          "sha256": "1d0eb3d18bd2ec5a5e72325c0ec7fb26de46887b2e80fd8f243da743a63425a6",
+          "git_blob_oid": "72a8854618c2299ed945ec6aa66da43f09626abb",
+          "native_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "native_policy": "native-default",
+          "qualification": "Exact fully accounted 163-byte AppleDouble layout: empty FinderInfo/resource fork, one 11-byte named provenance attribute; no generic binary-scan clearance claim",
+          "structural_proof_path": "appledouble-structure.json"
+        },
+        {
+          "member": "agent-abc72fb0e1c7fdeb7/docs/._SPEC.md",
+          "ordinal": 13,
+          "bytes": 163,
+          "sha256": "1d0eb3d18bd2ec5a5e72325c0ec7fb26de46887b2e80fd8f243da743a63425a6",
+          "git_blob_oid": "72a8854618c2299ed945ec6aa66da43f09626abb",
+          "native_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "native_policy": "native-default",
+          "qualification": "Exact fully accounted 163-byte AppleDouble layout: empty FinderInfo/resource fork, one 11-byte named provenance attribute; no generic binary-scan clearance claim",
+          "structural_proof_path": "appledouble-structure.json"
+        },
+        {
+          "member": "agent-abc72fb0e1c7fdeb7/docs/SPEC.md",
+          "ordinal": 14,
+          "bytes": 11522,
+          "sha256": "8df8f4a4b75fd7a5ee468c3a450982fd824cfa775a0d97b4eacca1b3f2b35dec",
+          "git_blob_oid": "f4b8fc69d52ee0948bdc007b536e2c37cc9dfbc1",
+          "native_report_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "native_policy": "native-default",
+          "qualification": "UTF-8 text without NUL, independently scanned as the exact logical member with unchanged native policy and native exit0"
+        }
+      ]
+    }
+  ],
+  "source_or_binary_body_reads_in_this_supplement": 0,
+  "original_source_mutations": 0,
+  "native_binary_zero_alone_is_not_binary_clearance": true
+}
