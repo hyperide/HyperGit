@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-05T06:30:29.251490+00:00",
+  "project": "hypergit",
+  "destination": {
+    "at": "2026-12-05T06:23:47.790657+00:00",
+    "project": "hypergit",
+    "repository": "alex-mextner/archive-hypergit-worktrees",
+    "canonical_project_url": "https://github.com/hyperide/HyperGit",
+    "archive_url": "https://github.com/alex-mextner/archive-hypergit-worktrees",
+    "clone_url": "https://github.com/alex-mextner/archive-hypergit-worktrees.git",
+    "owner_id": 111590326,
+    "repository_id": 1484373034,
+    "private": true,
+    "actions_enabled": false,
+    "existing_project_private": false,
+    "created_for_scoped_recovery": true,
+    "reason": "Exact historical gitapp HEAD a53e72f2b74ef04fe0b8644811991b351ae0ffa1 exists in current HyperGit repository 1282395448.",
+    "no_source_pushed_by_this_step": true
+  },
+  "containers": [
+    {
+      "id": "2049-16307452",
+      "original_path": "/run/media/ultra/backups/backups/odroid-wd500-20261114/data/mac-backups/root/archive/xp/gitapp__wt__agent-abc72fb0e1c7fdeb7.tar.zst",
+      "original_signature": {
+        "device": 2049,
+        "inode": 16307452,
+        "mode": 420,
+        "bytes": 6533,
+        "mtime_ns": 1790445242897239425,
+        "ctime_ns": 1794679081156856871,
+        "uid": 1000,
+        "gid": 1000,
+        "nlink": 1
+      },
+      "archive_path": "sources/2049-16307452/original.tar.zst",
+      "archive_sha256": "59172a66b5caa5b70d4037a107cf741ef074009109a66226de5f63bc847bd543",
+      "archive_bytes": 6533,
+      "decoded_tar_sha256": "ced786db600cdc521b88ccfb3cfb507517c602731ad1d8e7c6cfecd8188479b5",
+      "manifest_path": "sources/2049-16307452/manifest.json",
+      "manifest_sha256": "d48d1dc5bb32d8ba746b8575456c865855204dadd473dd5178b10c535271c0f1",
+      "member_count": 14,
+      "logical_regular_member_count": 11,
+      "scan_receipt_sha256": "f9de9e880eb37a33040423a98b333593e920bd89cd5eba12cded1373fdd7abe8"
+    }
+  ],
+  "scope": "Private preservation of exact named backup container files; this index does not authorize or report original-file deletion."
+}
